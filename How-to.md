@@ -127,7 +127,7 @@ The original default values can be restored using the following command:
 
 ## Using pre-configured Firefox profiles
 
-Containers created from the images with Firefox ([accetto/ubuntu-vnc-xfce-firefox][accetto-docker-ubuntu-vnc-xfce-firefox] or [accetto/ubuntu-vnc-xfce-firefox-plus][accetto-docker-ubuntu-vnc-xfce-firefox-plus]) can make use of the mounting point **/headless/.mozilla** and mount volumes on it.
+Containers created from the images with Firefox ([accetto/ubuntu-vnc-xfce-firefox-default][accetto-docker-ubuntu-vnc-xfce-firefox-default] or [accetto/ubuntu-vnc-xfce-firefox-plus][accetto-docker-ubuntu-vnc-xfce-firefox-plus]) can make use of the mounting point **/headless/.mozilla** and mount volumes on it.
 
 Both **named volumes** and **bind mounts** can be used. [Docker documentation][docker-doc-managing-data] explains the difference.
 
@@ -158,7 +158,7 @@ Be aware that the folder **/share/homes/joe/fxprofile** will be created if it ha
 <!-- References -->
 <!-- spell-checker:disable -->
 
-[accetto-docker-ubuntu-vnc-xfce-firefox]: https://hub.docker.com/r/accetto/ubuntu-vnc-xfce-firefox/
+[accetto-docker-ubuntu-vnc-xfce-firefox-default]: https://hub.docker.com/r/accetto/ubuntu-vnc-xfce-firefox-default/
 [accetto-docker-ubuntu-vnc-xfce-firefox-plus]: https://hub.docker.com/r/accetto/ubuntu-vnc-xfce-firefox-plus/
 
 [docker-doc-managing-data]: https://docs.docker.com/storage/
