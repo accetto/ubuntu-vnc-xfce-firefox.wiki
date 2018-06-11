@@ -1,5 +1,11 @@
 # Headless Ubuntu/Xfce containers with VNC/noVNC and Firefox
 
+## accetto/ubuntu-vnc-xfce-firefox
+
+[Docker Hub][this-docker] - [Git Hub][this-github] - [Changelog][this-changelog]
+
+***
+
 This Wiki contains supplementary documentation for the GitHub repository [accetto/ubuntu-vnc-xfce-firefox][this-github]. The repository contains resources for building Docker images based on [Ubuntu][docker-ubuntu], with [Xfce][xfce] desktops, headless **VNC**/[noVNC][novnc] environments and default installation of the current [Firefox][firefox] browser.
 
 The images can be also successfully built and used on NAS devices. They
@@ -18,8 +24,10 @@ If you do not find a solution, you can file a new issue. The better you describe
 <!-- References -->
 <!-- spell-checker:disable -->
 
+[this-docker]: https://hub.docker.com/r/accetto/ubuntu-vnc-xfce-firefox-default/
 [this-github]: https://github.com/accetto/ubuntu-vnc-xfce-firefox
-[this-changelog]: https://github.com/accetto/ubuntu-vnc-xfce-firefox/blob/master/changelog.md
+[this-changelog]: https://github.com/accetto/ubuntu-vnc-xfce-firefox/blob/master/CHANGELOG.md
+
 [this-readme]: https://github.com/accetto/ubuntu-vnc-xfce-firefox/blob/master/README.md
 [this-issues]: https://github.com/accetto/ubuntu-vnc-xfce-firefox/issues
 

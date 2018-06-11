@@ -21,13 +21,13 @@ The following container will listen on the host's **TCP** ports **25901** (VNC) 
 
     docker run -d -p 25901:5901 -p 26901:6901 accetto/ubuntu-vnc-xfce-firefox-default
 
-The following container wil create or re-use the local named volume **my\_Downloads** mounted as `/headless/Downloads`. The container will be accessible through the same **TCP** ports as the one above:
+The following container wil create or re-use the local named volume **my\_Downloads** mounted as `/home/headless/Downloads`. The container will be accessible through the same **TCP** ports as the one above:
 
-    docker run -d -p 25901:5901 -p 26901:6901 -v my_Downloads:/headless/Downloads accetto/ubuntu-vnc-xfce-firefox-default
+    docker run -d -p 25901:5901 -p 26901:6901 -v my_Downloads:/home/headless/Downloads accetto/ubuntu-vnc-xfce-firefox-default
 
 or using the newer syntax with **--mount** flag:
 
-    docker run -d -p 25901:5901 -p 26901:6901 --mount source=my_Downloads,target=/headless/Downloads accetto/ubuntu-vnc-xfce-firefox-default
+    docker run -d -p 25901:5901 -p 26901:6901 --mount source=my_Downloads,target=/home/headless/Downloads accetto/ubuntu-vnc-xfce-firefox-default
 
 [TOC](#user-content-table-of-content)
 
@@ -106,14 +106,14 @@ Again, depending on the use case, running a container under the privileged **roo
 The VNC parameters **BlacklistTimeout** and **BlacklistThreshold** are configurable through the build arguments **ARG_BLACKLIST_TIMEOUT**/**ARG_BLACKLIST_THRESHOLD** and environment variables **BLACKLIST_TIMEOUT**/**BLACKLIST_THRESHOLD**. Their original default values have been:
 
 ```ini
-BlacklistTimetout = 10
+BlacklistTimeout = 10
 BlacklistThreshold = 5
 ```
 
  However, since the version **1.1.3** they are set to the following values:
 
 ```ini
-BlacklistTimetout = 0
+BlacklistTimeout = 0
 BlacklistThreshold = 20
 ```
 
@@ -127,7 +127,7 @@ The original default values can be restored using the following command:
 
 ## Using pre-configured Firefox profiles
 
-Containers created from the images with Firefox ([accetto/ubuntu-vnc-xfce-firefox-default][accetto-docker-ubuntu-vnc-xfce-firefox-default] or [accetto/ubuntu-vnc-xfce-firefox-plus][accetto-docker-ubuntu-vnc-xfce-firefox-plus]) can make use of the mounting point **/headless/.mozilla** and mount volumes on it.
+Containers created from the images with Firefox ([accetto/ubuntu-vnc-xfce-firefox-default][accetto-docker-ubuntu-vnc-xfce-firefox-default] or [accetto/ubuntu-vnc-xfce-firefox-plus][accetto-docker-ubuntu-vnc-xfce-firefox-plus]) can make use of the mounting point **/home/headless/.mozilla** and mount volumes on it.
 
 Both **named volumes** and **bind mounts** can be used. [Docker documentation][docker-doc-managing-data] explains the difference.
 
@@ -137,7 +137,7 @@ Using **named volumes** is simpler, because they are managed by Docker itself.
 
 The following container uses the named volume **my_Firefox** for the Firefox profile:
 
-    docker run -d -p 25901:5901 -p 26901:6901 --mount source=my_Firefox,target=/headless/.mozilla accetto/ubuntu-vnc-xfce-firefox-default
+    docker run -d -p 25901:5901 -p 26901:6901 --mount source=my_Firefox,target=/home/headless/.mozilla accetto/ubuntu-vnc-xfce-firefox-default
 
 This way is the best, if the profile will be created as new and then configured using the Firefox browser itself. However, pre-loading profiles on named volumes could be complicated, because they are not intended to be modified from outside.
 
@@ -145,7 +145,7 @@ If you want to use an already existing Firefox profile, then it's easier to use 
 
 The following container uses the host's folder **/share/homes/joe/fxprofile** for the Firefox profile:
 
-    docker run -d -P -v /share/homes/joe/fxprofile:/headless/.mozilla accetto/ubuntu-vnc-xfce-firefox-default
+    docker run -d -P -v /share/homes/joe/fxprofile:/home/headless/.mozilla accetto/ubuntu-vnc-xfce-firefox-default
 
 The host's profile folder can already be pre-loaded with some pre-configured Firefox profile data, or the default profile created during the first Firefox run can be overwritten afterwards.
 
