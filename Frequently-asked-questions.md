@@ -17,7 +17,7 @@ Containers created from the images expose the following **TCP** ports:
 - port **5901** is used for access via a VNC viewer (e.g. [TigerVNC](http://tigervnc.org/) or [TightVNC](http://www.tightvnc.com))
 - port **6901** is used for access via a web browser with HTML5 support (noVNC)
 
-[TOC](#user-content-table-of-content)
+[TOC](#table-of-content)
 
 ## What volumes can be be used?
 
@@ -37,7 +37,7 @@ The following mounting point is specific to Firefox:
 
 Both *named volumes* and *bind mounts* can be used. More about volumes can be found in [Docker documentation][docker-doc-managing-data].
 
-[TOC](#user-content-table-of-content)
+[TOC](#table-of-content)
 
 ## What Ubuntu version is installed?
 
@@ -57,7 +57,7 @@ Release: 18.04
 Codename: bionic
 ```
 
-[TOC](#user-content-table-of-content)
+[TOC](#table-of-content)
 
 ## What Firefox version is installed?
 
@@ -73,13 +73,13 @@ The output will look similar to this:
 Mozilla Firefox 60.0.1
 ```
 
-[TOC](#user-content-table-of-content)
+[TOC](#table-of-content)
 
 ## Is running in foreground supported?
 
 Yes, containers created from this image can be used running in foreground (interactively). They even support several start-up options. Check the [HOWTO](how-to) page for more information.
 
-[TOC](#user-content-table-of-content)
+[TOC](#table-of-content)
 
 <!-- References -->
 <!-- spell-checker:disable -->
