@@ -8,8 +8,9 @@
 
 This Wiki contains supplementary documentation for the GitHub repository [accetto/ubuntu-vnc-xfce-firefox][this-github]. The repository contains resources for building Docker images based on [Ubuntu][docker-ubuntu], with [Xfce][xfce] desktops, headless **VNC**/[noVNC][novnc] environments and default installation of the current [Firefox][firefox] browser.
 
-The images can be also successfully built and used on NAS devices. They
-have been tested with [Container Station][container-station] from [QNAP][qnap].
+These images can be successfully built and used on Linux, NAS devices and Windows.
+
+They have been tested with [Docker CE][docker-ce] on [Ubuntu flavours][ubuntu-flavours], with [Container Station][container-station] on a NAS from [QNAP][qnap] and with [Docker for Windows][docker-for-windows] on Windows 10.
 
 The pre-built and regularly maintained images are contained in the [Docker repository][accetto-docker].
 
@@ -38,6 +39,11 @@ If you do not find a solution, you can file a new issue. The better you describe
 [accetto-github-ubuntu-vnc-xfce-firefox-plus]: https://github.com/accetto/ubuntu-vnc-xfce-firefox-plus
 
 [docker-ubuntu]: https://hub.docker.com/_/ubuntu/
+
+[docker-for-windows]: https://docs.docker.com/docker-for-windows/
+[docker-ce]: https://docs.docker.com/install/
+
+[ubuntu-flavours]: https://www.ubuntu.com/download/flavours
 
 [xfce]: http://www.xfce.org
 [novnc]: https://github.com/kanaka/noVNC
